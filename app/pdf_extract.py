@@ -1,4 +1,3 @@
-# filepath: d:\AI Learn\pdf-search-ta\app\pdf_extract.py
 from pathlib import Path
 from pypdf import PdfReader
 

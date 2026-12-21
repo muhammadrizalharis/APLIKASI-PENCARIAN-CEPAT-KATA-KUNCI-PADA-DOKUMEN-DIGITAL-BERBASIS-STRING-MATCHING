@@ -1,4 +1,3 @@
-# filepath: d:\AI Learn\pdf-search-ta\app\search_algos.py
 from __future__ import annotations
 
 from dataclasses import dataclass
