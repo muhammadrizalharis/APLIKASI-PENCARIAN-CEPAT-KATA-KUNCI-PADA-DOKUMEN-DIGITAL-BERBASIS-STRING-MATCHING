@@ -1,4 +1,4 @@
-# filepath: d:\AI Learn\pdf-search-ta\app\__init__.py# Package marker
+# Package marker
 
 from .config import *
 
